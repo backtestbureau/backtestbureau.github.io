@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtest Bureau: how every case is tested</title>
+<meta name="description" content="How every Backtest Bureau case is tested. Educational backtest. Past results don&#x27;t predict future returns. Not financial advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0000F2;--text:#FFFFFF;--muted:#C9D2FF;--accent:#FFD400;--line:#6B6BFF;
+--card:#1515F3}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text)}
+body{font-family:"Barlow Condensed",system-ui,sans-serif;font-size:19px;line-height:1.35;
+min-height:100vh;background-image:linear-gradient(var(--line) 1px,transparent 1px),
+linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:120px 120px}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.86;z-index:-1}
+main{max-width:520px;margin:0 auto;padding:28px 18px 24px;position:relative}
+h1{font-size:30px;line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:.5px}
+h1 span{display:block;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:15px;
+letter-spacing:4px;color:var(--accent);margin-bottom:6px}
+ol{list-style:none;counter-reset:n;padding:0;margin:0 0 18px}
+ol li{counter-increment:n;display:flex;gap:12px;padding:7px 0;border-top:1px solid var(--line);
+font-weight:700;font-size:20px}
+ol li::before{content:counter(n,decimal-leading-zero);font-family:"JetBrains Mono",
+ui-monospace,monospace;color:var(--accent);font-size:16px;padding-top:3px;flex:0 0 26px}
+p{margin:0 0 14px}
+.limits{color:var(--muted)}
+.disclaimer{background:var(--card);border:2px solid var(--text);border-radius:10px;
+padding:12px 14px;font-weight:700;margin-top:6px}
+</style>
+</head>
+<body>
+<main>
+<h1><span>BACKTEST BUREAU</span>How every case is tested</h1>
+<ol><li>Real market data, all available history.</li><li>Rules written down before the test, nothing tuned afterwards.</li><li>Fees and slippage on every trade.</li><li>The verdict uses only the most recent 30% of history, which the rules never saw.</li><li>Compared with just holding and with 1,000 random traders.</li><li>Every case has to clear the same bar.</li></ol>
+<p class="limits">What this can't tell you: it describes the past, and it tests one written-down version of each rule.</p>
+<p>Want the full method, or have comments or corrections? DM @backtestbureau on Instagram or TikTok. I'm open to suggestions, and confirmed mistakes get fixed.</p>
+<p class="disclaimer">Educational backtest. Past results don't predict future returns. Not financial advice.</p>
+</main>
+</body>
+</html>
