@@ -1,0 +1,1 @@
+import{n as e}from"./progress.Duqj1V-u.js";var t=e();for(let e of document.querySelectorAll(`[data-slug]`))t.completed[e.dataset.slug??``]&&(e.classList.add(`is-done`),e.querySelector(`[data-done]`)?.removeAttribute(`hidden`));

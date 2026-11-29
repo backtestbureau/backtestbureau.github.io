@@ -1,0 +1,1 @@
+import{n as e,t}from"./progress.Duqj1V-u.js";var n=t(e()),r=document.querySelector(`[data-streak]`);r&&n>0&&(r.querySelector(`[data-streak-count]`).textContent=String(n),r.hidden=!1);
